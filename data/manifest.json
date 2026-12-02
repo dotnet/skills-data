@@ -1,4 +1,5 @@
 {
+  "generated": "2026-11-30T21:37:31.3470000+00:00",
   "sessions": [
     {
       "url": "sessions/pr/687/dotnet-msbuild/add-a-module-to-an-f--project--baseline--run0.jsonl",
@@ -291902,6 +291903,5 @@
       ],
       "mtime": 1796074644087
     }
-  ],
-  "generated": "2026-11-30T21:37:31.3470000+00:00"
+  ]
 }
