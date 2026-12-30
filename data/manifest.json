@@ -1,5 +1,4 @@
 {
-  "generated": "2026-12-24T00:06:10.5370000+00:00",
   "sessions": [
     {
       "name": "dotnet-aspnetcore / add-a-new-api-endpoint-to-an-existing-controller-based-project (baseline)",
@@ -291903,5 +291902,6 @@
       "mtime": 1798070762596,
       "id": "pr/653/dotnet-test/recognize-well-written-tests-without-inventing-false-positives--plugin--run2"
     }
-  ]
+  ],
+  "generated": "2026-12-24T00:06:10.5370000+00:00"
 }
